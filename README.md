@@ -14,6 +14,8 @@ Companion to [WifiTrayIcon](https://github.com/syedabdhalim/WifiTrayIcon).
   - Add a device, send or receive files (`fsquirt`)
 - Right-click: Bluetooth settings, Devices and Printers, refresh, exit
 
+![Bluetooth device menu in RetroBar](docs/menu.png)
+
 The icon is the Windows Bluetooth glyph, read from `bthprops.cpl` at run time and drawn at the current tray-icon size.
 
 ## How connecting works
