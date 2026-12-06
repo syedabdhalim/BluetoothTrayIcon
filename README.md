@@ -32,7 +32,7 @@ cl /nologo /EHsc /std:c++17 /await /W4 /DUNICODE /D_UNICODE /O2 /Fe:BluetoothTra
    /link /SUBSYSTEM:WINDOWS user32.lib gdi32.lib shell32.lib ole32.lib windowsapp.lib
 ```
 
-or run `build.bat` after adjusting the Visual Studio path inside it. `install.ps1` copies the build to `%LOCALAPPDATA%BluetoothTrayIcon` and adds a Startup shortcut (`-NoAutostart` to skip it); `setup.iss` builds an Inno Setup installer instead.
+or run `build.bat` after adjusting the Visual Studio path inside it. `install.ps1` copies the build to `%LOCALAPPDATA%\BluetoothTrayIcon` and adds a Startup shortcut (`-NoAutostart` to skip it); `setup.iss` builds an Inno Setup installer instead.
 
 The executable is not code signed, so antivirus engines may flag it. Building it yourself is the safest option.
 
