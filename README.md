@@ -47,7 +47,7 @@ BluetoothTrayIcon.exe --icons out.bmp [size] the three icon states side by side
 
 ## Status and limitations
 
-- Limited testing so far: Windows 11 with RetroBar, a Realtek Bluetooth adapter and two pairs of headphones (connect confirmed working).
+- Limited testing so far: Windows 11 with RetroBar, a Realtek Bluetooth adapter and two pairs of headphones (connect and disconnect confirmed working).
 - Connect / disconnect works only for audio devices. Other devices are connected by Windows on its own; their entry opens Settings.
 - Pairing and removing devices is left to Windows Settings ("Add a device..." opens the pairing dialog).
 - Bluetooth LE Audio devices have not been tested.
